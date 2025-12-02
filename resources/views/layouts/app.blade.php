@@ -228,6 +228,40 @@
                                 </div>
                             </a>
                         </li>
+                        {{-- === EXTERNAL LINK KE INVENTARIS (BEDA TAPI TETAP SENADA) === --}}
+<li class="pt-3 mt-3 border-t border-gray-700">
+    <a href="http://127.0.0.1:8000/dashboard" target="_blank" rel="noopener"
+       class="relative flex items-center gap-3 px-3 py-3 rounded-lg
+              bg-gray-800/40 text-gray-200 
+              border border-dashed border-blue-500/50
+              ring-1 ring-blue-500/10
+              hover:bg-gray-800/70 hover:border-blue-400/70 hover:ring-blue-400/20
+              transition-all duration-150"
+       :class="sidebarOpen ? '' : 'justify-center'">
+
+        {{-- icon tetap senada --}}
+        <i class="fa-solid fa-warehouse w-5 h-5 flex-shrink-0 text-center text-blue-300"></i>
+
+        <div class="nav-text whitespace-nowrap overflow-hidden" x-show="sidebarOpen" x-cloak>
+            <div class="flex items-center gap-2">
+                <span class="font-semibold block text-sm">Inventaris</span>
+                <span class="text-[10px] px-1.5 py-0.5 rounded bg-blue-900/60 text-blue-200 font-bold tracking-wider">
+                    EXTERNAL
+                </span>
+            </div>
+            <p class="text-xs text-gray-400 italic">
+                Sistem inventaris (tab baru)
+            </p>
+        </div>
+
+        {{-- tanda keluar kecil di pojok kanan --}}
+        <div class="absolute right-3 top-1/2 -translate-y-1/2 text-blue-300/70">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+        </div>
+    </a>
+</li>
+{{-- === END EXTERNAL LINK === --}}
+
                     </ul>
                 </nav>
             </div>
